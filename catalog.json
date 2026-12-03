@@ -47,6 +47,17 @@
       "sizeBytes": 3085629
     },
     {
+      "id": "g1-gen",
+      "grade": 1,
+      "subject": "gen",
+      "title": "hhh",
+      "titleAm": "ሸኘነ",
+      "language": "am",
+      "pdfUrl": "grade%201/%E1%88%B8%E1%8A%98%E1%8A%90.pdf",
+      "pages": 2,
+      "sizeBytes": 273143
+    },
+    {
       "id": "g2-gez",
       "grade": 2,
       "subject": "gez",
