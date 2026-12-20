@@ -263,6 +263,17 @@
       "sizeBytes": 2333864
     },
     {
+      "id": "g5-eth-2",
+      "grade": 5,
+      "subject": "eth",
+      "title": "Christian Ethics",
+      "titleAm": "ክርስቲያናዊ ስነምግባር",
+      "language": "am",
+      "pdfUrl": "grade%205/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD%202.pdf",
+      "pages": 50,
+      "sizeBytes": 1690193
+    },
+    {
       "id": "g6-gez",
       "grade": 6,
       "subject": "gez",
