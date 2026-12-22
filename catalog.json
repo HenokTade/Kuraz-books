@@ -8,7 +8,8 @@
       "language": "am",
       "pdfUrl": "grade%201/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 54,
-      "sizeBytes": 2734790
+      "sizeBytes": 2734790,
+      "gitSha": "67d5ba9f776e60a5e134d4b62dff4e1ed1d2d9e9"
     },
     {
       "id": "g1-fai",
@@ -17,7 +18,8 @@
       "language": "am",
       "pdfUrl": "grade%201/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%90%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 42,
-      "sizeBytes": 3563462
+      "sizeBytes": 3563462,
+      "gitSha": "860e55982748bf8e9f77700b2bf9bc46b9615319"
     },
     {
       "id": "g1-lit",
@@ -26,7 +28,8 @@
       "language": "am",
       "pdfUrl": "grade%201/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 44,
-      "sizeBytes": 3312258
+      "sizeBytes": 3312258,
+      "gitSha": "cc8923fc35d2e6e26b1e215d779d350e6d4600a8"
     },
     {
       "id": "g1-bib",
@@ -35,7 +38,8 @@
       "language": "am",
       "pdfUrl": "grade%201/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 76,
-      "sizeBytes": 18039142
+      "sizeBytes": 18039142,
+      "gitSha": "de98f17756feffa662e2bc98f2595bf641fc0211"
     },
     {
       "id": "g1-eth",
@@ -44,7 +48,8 @@
       "language": "am",
       "pdfUrl": "grade%201/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 46,
-      "sizeBytes": 3085629
+      "sizeBytes": 3085629,
+      "gitSha": "6ac742f46e68cb469a6b4930992599bf76bfb6b5"
     },
     {
       "id": "g2-gez",
@@ -53,7 +58,8 @@
       "language": "am",
       "pdfUrl": "grade%202/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 46,
-      "sizeBytes": 1618793
+      "sizeBytes": 1618793,
+      "gitSha": "5a8d73aa9d6ade78ebfb029bf2b17345877d9140"
     },
     {
       "id": "g2-fai",
@@ -62,7 +68,8 @@
       "language": "am",
       "pdfUrl": "grade%202/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%90%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 40,
-      "sizeBytes": 2509856
+      "sizeBytes": 2509856,
+      "gitSha": "aa0fa7e2df4b8307439af9c1312491a129f5d9a2"
     },
     {
       "id": "g2-lit",
@@ -71,7 +78,8 @@
       "language": "am",
       "pdfUrl": "grade%202/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 44,
-      "sizeBytes": 1811043
+      "sizeBytes": 1811043,
+      "gitSha": "8a7617225a9b1dc6933fc00fb52e816c91b45890"
     },
     {
       "id": "g2-bib",
@@ -80,7 +88,8 @@
       "language": "am",
       "pdfUrl": "grade%202/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 62,
-      "sizeBytes": 11092068
+      "sizeBytes": 11092068,
+      "gitSha": "d9196f058f24f9581c5309c4e45f6aff94056e9d"
     },
     {
       "id": "g2-eth",
@@ -89,7 +98,8 @@
       "language": "am",
       "pdfUrl": "grade%202/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 36,
-      "sizeBytes": 2277129
+      "sizeBytes": 2277129,
+      "gitSha": "972322f3af67136c9fbda4afa5918737eed4ec1c"
     },
     {
       "id": "g2-his",
@@ -98,7 +108,8 @@
       "language": "am",
       "pdfUrl": "grade%202/%E1%8B%A8%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 26,
-      "sizeBytes": 1628966
+      "sizeBytes": 1628966,
+      "gitSha": "0b189f5718071fff10f041ecb89657db20d264e5"
     },
     {
       "id": "g3-gez",
@@ -107,7 +118,8 @@
       "language": "am",
       "pdfUrl": "grade%203/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 34,
-      "sizeBytes": 1000984
+      "sizeBytes": 1000984,
+      "gitSha": "ed8109b5de6159dcaa9a2e84c199f743ca992c96"
     },
     {
       "id": "g3-fai",
@@ -116,7 +128,8 @@
       "language": "am",
       "pdfUrl": "grade%203/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%90%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 33,
-      "sizeBytes": 963693
+      "sizeBytes": 963693,
+      "gitSha": "ba4d3a2ea0d8f14b5df2f84666f865c162215731"
     },
     {
       "id": "g3-lit",
@@ -125,7 +138,8 @@
       "language": "am",
       "pdfUrl": "grade%203/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 28,
-      "sizeBytes": 3152027
+      "sizeBytes": 3152027,
+      "gitSha": "32b7d8cf55baff7325c135a9ba66e57025fa4271"
     },
     {
       "id": "g3-bib",
@@ -134,7 +148,8 @@
       "language": "am",
       "pdfUrl": "grade%203/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 86,
-      "sizeBytes": 3855336
+      "sizeBytes": 3855336,
+      "gitSha": "7caa68fad89230afc50a05ff662a6de9fe26c9e2"
     },
     {
       "id": "g3-eth",
@@ -143,7 +158,8 @@
       "language": "am",
       "pdfUrl": "grade%203/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 44,
-      "sizeBytes": 2368587
+      "sizeBytes": 2368587,
+      "gitSha": "c9892c27a641780868cc975f31f25d0e4453aef1"
     },
     {
       "id": "g3-his",
@@ -152,7 +168,8 @@
       "language": "am",
       "pdfUrl": "grade%203/%E1%8B%A8%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 39,
-      "sizeBytes": 13450078
+      "sizeBytes": 13450078,
+      "gitSha": "989a0601a6f541f41e4cc49f0453e25c36bda7d7"
     },
     {
       "id": "g4-gez",
@@ -161,7 +178,8 @@
       "language": "am",
       "pdfUrl": "grade%204/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 36,
-      "sizeBytes": 1263788
+      "sizeBytes": 1263788,
+      "gitSha": "fd05b38dd8ac4e7d0782e7130bb02ec47f52c865"
     },
     {
       "id": "g4-fai",
@@ -170,7 +188,8 @@
       "language": "am",
       "pdfUrl": "grade%204/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%83%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 70,
-      "sizeBytes": 2534602
+      "sizeBytes": 2534602,
+      "gitSha": "ac3d34028a44bec4da18eed89be58be7c252672b"
     },
     {
       "id": "g4-lit",
@@ -179,7 +198,8 @@
       "language": "am",
       "pdfUrl": "grade%204/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 35,
-      "sizeBytes": 665075
+      "sizeBytes": 665075,
+      "gitSha": "31d509368e456f500d49d13429ae859a8e579ab0"
     },
     {
       "id": "g4-bib",
@@ -188,7 +208,8 @@
       "language": "am",
       "pdfUrl": "grade%204/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 47,
-      "sizeBytes": 706389
+      "sizeBytes": 706389,
+      "gitSha": "1d51b4904d91eae138d9ab604d3598c0ec294dae"
     },
     {
       "id": "g4-eth",
@@ -197,7 +218,8 @@
       "language": "am",
       "pdfUrl": "grade%204/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%A5%E1%8A%90%20%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 46,
-      "sizeBytes": 2137413
+      "sizeBytes": 2137413,
+      "gitSha": "582518188729efaf23ab60cc9e0110f6476b9047"
     },
     {
       "id": "g4-his",
@@ -206,7 +228,8 @@
       "language": "am",
       "pdfUrl": "grade%204/%E1%8B%A8%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 26,
-      "sizeBytes": 532597
+      "sizeBytes": 532597,
+      "gitSha": "8987aff465cc1d8ec303e8fc1466bdf792fea2b1"
     },
     {
       "id": "g5-gez",
@@ -215,7 +238,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 52,
-      "sizeBytes": 1588803
+      "sizeBytes": 1588803,
+      "gitSha": "b86a555c355442916008d9362310edce50ca7360"
     },
     {
       "id": "g5-fai",
@@ -224,7 +248,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%80%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 23,
-      "sizeBytes": 1441122
+      "sizeBytes": 1441122,
+      "gitSha": "9fa60268de2f139804c522bcef30a791572806ed"
     },
     {
       "id": "g5-lit",
@@ -233,7 +258,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 25,
-      "sizeBytes": 532823
+      "sizeBytes": 532823,
+      "gitSha": "70dd122f4331302d601ce71135685efc1a40ce08"
     },
     {
       "id": "g5-bib",
@@ -242,7 +268,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8C%BB%E1%88%95%E1%8D%8D%E1%89%B5.pdf",
       "pages": 48,
-      "sizeBytes": 13831821
+      "sizeBytes": 13831821,
+      "gitSha": "d100f83293bf549cd99228c84475fa7bf271ca5b"
     },
     {
       "id": "g5-eth",
@@ -251,7 +278,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 50,
-      "sizeBytes": 1419933
+      "sizeBytes": 1419933,
+      "gitSha": "cb7479678ce0f82c7de5c4e1956171329f8da99f"
     },
     {
       "id": "g5-his",
@@ -260,7 +288,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%8B%A8%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 64,
-      "sizeBytes": 2333864
+      "sizeBytes": 2333864,
+      "gitSha": "688f0f75563b2187ca1a926f1396d6310e63b8f2"
     },
     {
       "id": "g5-eth-2",
@@ -271,7 +300,8 @@
       "language": "am",
       "pdfUrl": "grade%205/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD%202.pdf",
       "pages": 50,
-      "sizeBytes": 1690193
+      "sizeBytes": 1690193,
+      "gitSha": "dd881d7e3764b9148eeb7c3c4b748f7ad332e0db"
     },
     {
       "id": "g6-gez",
@@ -280,7 +310,8 @@
       "language": "am",
       "pdfUrl": "grade%206/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 58,
-      "sizeBytes": 1345766
+      "sizeBytes": 1345766,
+      "gitSha": "50f6256a7d0c1b6f905c0ccdcceb5e1778a6f2c4"
     },
     {
       "id": "g6-fai",
@@ -289,7 +320,8 @@
       "language": "am",
       "pdfUrl": "grade%206/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%90%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 86,
-      "sizeBytes": 1180722
+      "sizeBytes": 1180722,
+      "gitSha": "53ec725e931bf8098e00f887cb863017ace60952"
     },
     {
       "id": "g6-lit",
@@ -298,7 +330,8 @@
       "language": "am",
       "pdfUrl": "grade%206/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 68,
-      "sizeBytes": 1866244
+      "sizeBytes": 1866244,
+      "gitSha": "14904e71188927881d63a28f57117723d8e03d32"
     },
     {
       "id": "g6-bib",
@@ -307,7 +340,8 @@
       "language": "am",
       "pdfUrl": "grade%206/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 78,
-      "sizeBytes": 1736535
+      "sizeBytes": 1736535,
+      "gitSha": "c20edffa649f666bb3fa8c63badf9c235b2711d8"
     },
     {
       "id": "g6-eth",
@@ -316,7 +350,8 @@
       "language": "am",
       "pdfUrl": "grade%206/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 64,
-      "sizeBytes": 1575107
+      "sizeBytes": 1575107,
+      "gitSha": "415840d4496d4a8d1200ca425bd4876211db17af"
     },
     {
       "id": "g6-his",
@@ -325,7 +360,8 @@
       "language": "am",
       "pdfUrl": "grade%206/%E1%8B%A8%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 54,
-      "sizeBytes": 1485527
+      "sizeBytes": 1485527,
+      "gitSha": "2f71df7d056ab5b39216b49e43d380084053eb34"
     },
     {
       "id": "g7-gez",
@@ -334,7 +370,8 @@
       "language": "am",
       "pdfUrl": "grade%207/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 68,
-      "sizeBytes": 1599065
+      "sizeBytes": 1599065,
+      "gitSha": "d0ca6d33fd1e546615885e0bc22b43a03783ff82"
     },
     {
       "id": "g7-fai",
@@ -343,7 +380,8 @@
       "language": "am",
       "pdfUrl": "grade%207/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%90%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
       "pages": 52,
-      "sizeBytes": 1245548
+      "sizeBytes": 1245548,
+      "gitSha": "b99757c41afe2e6a8805301275822d248c214cd9"
     },
     {
       "id": "g7-lit",
@@ -352,7 +390,8 @@
       "language": "am",
       "pdfUrl": "grade%207/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 142,
-      "sizeBytes": 3298582
+      "sizeBytes": 3298582,
+      "gitSha": "c812e0ddf4650b6daafe41fe97670f7f65f57c20"
     },
     {
       "id": "g7-bib",
@@ -361,7 +400,8 @@
       "language": "am",
       "pdfUrl": "grade%207/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 94,
-      "sizeBytes": 2988321
+      "sizeBytes": 2988321,
+      "gitSha": "7bbd52064017d4d1493182dca999f83da8f46929"
     },
     {
       "id": "g7-eth",
@@ -370,7 +410,8 @@
       "language": "am",
       "pdfUrl": "grade%207/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 66,
-      "sizeBytes": 2095520
+      "sizeBytes": 2095520,
+      "gitSha": "3944102fa3175a9da92255a0805b908013b36e3a"
     },
     {
       "id": "g7-his",
@@ -379,7 +420,8 @@
       "language": "am",
       "pdfUrl": "grade%207/%E1%8B%A8%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 104,
-      "sizeBytes": 3431182
+      "sizeBytes": 3431182,
+      "gitSha": "4dbd75a4a87be7c552caee2e87858a6bf39a3b6a"
     },
     {
       "id": "g8-gez",
@@ -388,7 +430,8 @@
       "language": "am",
       "pdfUrl": "grade%208/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
       "pages": 50,
-      "sizeBytes": 835445
+      "sizeBytes": 835445,
+      "gitSha": "388e1f81006cd1ac82231bd81b6dfd2c6efb820a"
     },
     {
       "id": "g8-lit",
@@ -397,7 +440,8 @@
       "language": "am",
       "pdfUrl": "grade%208/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 45,
-      "sizeBytes": 4075822
+      "sizeBytes": 4075822,
+      "gitSha": "d42b113e9079805c791e082234e7e1b0e99fd341"
     },
     {
       "id": "g8-bib",
@@ -406,7 +450,8 @@
       "language": "am",
       "pdfUrl": "grade%208/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 50,
-      "sizeBytes": 1332739
+      "sizeBytes": 1332739,
+      "gitSha": "e8c61d753850ad3236669068e1384305addde394"
     },
     {
       "id": "g8-sal",
@@ -415,7 +460,8 @@
       "language": "am",
       "pdfUrl": "grade%208/%E1%8A%90%E1%8C%88%E1%88%A8%20%E1%8B%B5%E1%8A%85%E1%8A%90%E1%89%B5.pdf",
       "pages": 23,
-      "sizeBytes": 1866391
+      "sizeBytes": 1866391,
+      "gitSha": "5b4c5fd42025379353f03d17ece3f53111ce8da2"
     },
     {
       "id": "g8-eth",
@@ -424,7 +470,8 @@
       "language": "am",
       "pdfUrl": "grade%208/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
       "pages": 29,
-      "sizeBytes": 720571
+      "sizeBytes": 720571,
+      "gitSha": "ae45afcf1192e021459f08a5adcf34d802e99e8b"
     },
     {
       "id": "g8-his",
@@ -433,7 +480,8 @@
       "language": "am",
       "pdfUrl": "grade%208/%E1%8B%A8%E1%89%A4%E1%89%B0%20%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95%20%E1%89%B3%E1%88%AA%E1%8A%AD.pdf",
       "pages": 37,
-      "sizeBytes": 3723735
+      "sizeBytes": 3723735,
+      "gitSha": "d2ee9c4b2500862a1adc958d393faf35ebfdfc2f"
     },
     {
       "id": "g9-lit",
@@ -442,7 +490,8 @@
       "language": "am",
       "pdfUrl": "grade%209/%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B0%20%E1%89%A4%E1%89%B0%20%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 51,
-      "sizeBytes": 914386
+      "sizeBytes": 914386,
+      "gitSha": "8338b03215f4543f8e83ac65a2c2a5066a2f141f"
     },
     {
       "id": "g9-bib",
@@ -451,7 +500,8 @@
       "language": "am",
       "pdfUrl": "grade%209/%E1%89%85%E1%8B%B1%E1%88%B3%E1%89%B5%20%E1%88%98%E1%8D%85%E1%88%80%E1%8D%8D%E1%89%B5%20%E1%8C%A5%E1%8A%93%E1%89%B5.pdf",
       "pages": 38,
-      "sizeBytes": 777671
+      "sizeBytes": 777671,
+      "gitSha": "167cdd259777874ce54cc0a4ecef18a4ac74e350"
     },
     {
       "id": "g10-mgt",
@@ -460,7 +510,8 @@
       "language": "am",
       "pdfUrl": "grade%2010/%E1%88%A5%E1%88%AB%20%E1%8A%A0%E1%88%98%E1%88%AB%E1%88%AD.pdf",
       "pages": 38,
-      "sizeBytes": 1227728
+      "sizeBytes": 1227728,
+      "gitSha": "ff53565e9f978c08a7d4b0d2d1c4e1eac9b330ad"
     },
     {
       "id": "g10-lit",
@@ -469,7 +520,8 @@
       "language": "am",
       "pdfUrl": "grade%2010/%E1%88%A5%E1%88%AD%E1%8B%90%E1%89%B0%20%E1%89%A4%E1%89%B0%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%95.pdf",
       "pages": 58,
-      "sizeBytes": 715198
+      "sizeBytes": 715198,
+      "gitSha": "81d559e6b27164899e290117ad36d8d95e443bff"
     },
     {
       "id": "g10-his",
@@ -480,7 +532,8 @@
       "pages": 38,
       "sizeBytes": 1874599,
       "titleAm": "የኢትዮጵያ ቤተ ክርስቲያን ታሪክ",
-      "title": "Ethiopian Church History"
+      "title": "Ethiopian Church History",
+      "gitSha": "83dde41473989734b757e90ba485e4c3e21d37c6"
     }
   ]
 }
