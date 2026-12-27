@@ -515,6 +515,17 @@
       "sizeBytes": 692526
     },
     {
+      "id": "g9-fai",
+      "grade": 9,
+      "subject": "fai",
+      "title": "Foundations of faith",
+      "titleAm": "መሠረተ ሃይማኖት",
+      "language": "am",
+      "pdfUrl": "grade%209/%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0%20%E1%88%83%E1%8B%AD%E1%88%9B%E1%8A%96%E1%89%B5.pdf",
+      "pages": 40,
+      "sizeBytes": 1163676
+    },
+    {
       "id": "g10-mgt",
       "grade": 10,
       "subject": "mgt",
