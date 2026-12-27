@@ -526,6 +526,17 @@
       "sizeBytes": 1163676
     },
     {
+      "id": "g9-gez",
+      "grade": 9,
+      "subject": "gez",
+      "title": "Ge'ez language",
+      "titleAm": "ልሳነ ግዕዝ",
+      "language": "am",
+      "pdfUrl": "grade%209/%E1%88%8D%E1%88%B3%E1%8A%90%20%E1%8C%8D%E1%8B%95%E1%8B%9D.pdf",
+      "pages": 22,
+      "sizeBytes": 1772434
+    },
+    {
       "id": "g10-mgt",
       "grade": 10,
       "subject": "mgt",
