@@ -504,6 +504,17 @@
       "gitSha": "167cdd259777874ce54cc0a4ecef18a4ac74e350"
     },
     {
+      "id": "g9-eth",
+      "grade": 9,
+      "subject": "eth",
+      "title": "Church Ethicz",
+      "titleAm": "ክርስቲያናዊ ስነምግባር",
+      "language": "am",
+      "pdfUrl": "grade%209/%E1%8A%AD%E1%88%AD%E1%88%B5%E1%89%B2%E1%8B%AB%E1%8A%93%E1%8B%8A%20%E1%88%B5%E1%8A%90%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD.pdf",
+      "pages": 37,
+      "sizeBytes": 692526
+    },
+    {
       "id": "g10-mgt",
       "grade": 10,
       "subject": "mgt",
