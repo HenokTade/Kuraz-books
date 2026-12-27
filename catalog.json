@@ -537,6 +537,17 @@
       "sizeBytes": 1772434
     },
     {
+      "id": "g9-gen",
+      "grade": 9,
+      "subject": "gen",
+      "title": "Arts",
+      "titleAm": "ሥነ ጥበብ",
+      "language": "am",
+      "pdfUrl": "grade%209/%E1%88%A5%E1%8A%90%20%E1%8C%A5%E1%89%A0%E1%89%A5.pdf",
+      "pages": 32,
+      "sizeBytes": 1594675
+    },
+    {
       "id": "g10-mgt",
       "grade": 10,
       "subject": "mgt",
